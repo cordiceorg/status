@@ -1,0 +1,7 @@
+# Bug reports and questions belong with the code, not with the status page.
+# This repository holds only the monitors and the incidents they raise.
+blank_issues_enabled: false
+contact_links:
+  - name: Something wrong with Cordice itself
+    url: https://cordice.org/support
+    about: Bugs, crashes and anything about the app go to Cordice support.
