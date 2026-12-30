@@ -1,7 +1,7 @@
 url: https://gw.cordice.org/healthz
-status: up
-code: 200
-responseTime: 411
-lastUpdated: 2026-12-29T23:29:43.945Z
+status: down
+code: 502
+responseTime: 188
+lastUpdated: 2026-12-30T10:08:37.195Z
 startTime: 2026-11-11T23:30:08.495Z
 generator: Upptime <https://github.com/upptime/upptime>
