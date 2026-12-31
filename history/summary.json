@@ -5,18 +5,19 @@
     "icon": "https://cordice.org/mark.svg",
     "slug": "web-app",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 248,
-    "timeDay": 333,
-    "timeWeek": 550,
-    "timeMonth": 248,
-    "timeYear": 248,
+    "uptime": "98.78%",
+    "uptimeDay": "39.92%",
+    "uptimeWeek": "91.42%",
+    "uptimeMonth": "98.03%",
+    "uptimeYear": "98.78%",
+    "time": 247,
+    "timeDay": 250,
+    "timeWeek": 511,
+    "timeMonth": 247,
+    "timeYear": 247,
     "dailyMinutesDown": {
-      "2026-12-30": 1
+      "2026-12-31": 33,
+      "2026-12-30": 832
     }
   },
   {
@@ -25,18 +26,19 @@
     "icon": "https://cordice.org/mark.svg",
     "slug": "api",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 240,
-    "timeDay": 400,
-    "timeWeek": 531,
-    "timeMonth": 240,
-    "timeYear": 240,
+    "uptime": "99.58%",
+    "uptimeDay": "39.94%",
+    "uptimeWeek": "91.42%",
+    "uptimeMonth": "98.03%",
+    "uptimeYear": "99.58%",
+    "time": 247,
+    "timeDay": 382,
+    "timeWeek": 513,
+    "timeMonth": 247,
+    "timeYear": 247,
     "dailyMinutesDown": {
-      "2026-12-30": 1
+      "2026-12-31": 33,
+      "2026-12-30": 832
     }
   },
   {
@@ -45,18 +47,19 @@
     "icon": "https://cordice.org/mark.svg",
     "slug": "messages-in-real-time",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "98.78%",
+    "uptimeDay": "39.95%",
+    "uptimeWeek": "91.42%",
+    "uptimeMonth": "98.03%",
+    "uptimeYear": "98.78%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 1
+      "2026-12-31": 33,
+      "2026-12-30": 831
     }
   },
   {
@@ -65,18 +68,19 @@
     "icon": "https://cordice.org/mark.svg",
     "slug": "voice-and-video-calls",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 211,
-    "timeDay": 404,
-    "timeWeek": 430,
-    "timeMonth": 211,
-    "timeYear": 211,
+    "uptime": "98.78%",
+    "uptimeDay": "39.97%",
+    "uptimeWeek": "91.42%",
+    "uptimeMonth": "98.03%",
+    "uptimeYear": "98.78%",
+    "time": 212,
+    "timeDay": 341,
+    "timeWeek": 413,
+    "timeMonth": 212,
+    "timeYear": 212,
     "dailyMinutesDown": {
-      "2026-12-30": 1
+      "2026-12-31": 33,
+      "2026-12-30": 831
     }
   },
   {
@@ -85,18 +89,19 @@
     "icon": "https://cordice.org/mark.svg",
     "slug": "files-and-media",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 201,
-    "timeDay": 333,
-    "timeWeek": 443,
-    "timeMonth": 201,
-    "timeYear": 201,
+    "uptime": "98.78%",
+    "uptimeDay": "39.99%",
+    "uptimeWeek": "91.43%",
+    "uptimeMonth": "98.03%",
+    "uptimeYear": "98.78%",
+    "time": 200,
+    "timeDay": 251,
+    "timeWeek": 407,
+    "timeMonth": 200,
+    "timeYear": 200,
     "dailyMinutesDown": {
-      "2026-12-30": 0
+      "2026-12-31": 33,
+      "2026-12-30": 831
     }
   },
   {
@@ -105,17 +110,20 @@
     "icon": "https://cordice.org/mark.svg",
     "slug": "sign-in-codes-by-email",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 461,
-    "timeDay": 801,
-    "timeWeek": 1027,
-    "timeMonth": 461,
-    "timeYear": 461,
-    "dailyMinutesDown": {}
+    "uptime": "98.78%",
+    "uptimeDay": "40.00%",
+    "uptimeWeek": "91.43%",
+    "uptimeMonth": "98.03%",
+    "uptimeYear": "98.78%",
+    "time": 460,
+    "timeDay": 376,
+    "timeWeek": 930,
+    "timeMonth": 460,
+    "timeYear": 460,
+    "dailyMinutesDown": {
+      "2026-12-31": 33,
+      "2026-12-30": 831
+    }
   },
   {
     "name": "Short links",
@@ -128,11 +136,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 281,
-    "timeDay": 194,
-    "timeWeek": 243,
-    "timeMonth": 281,
-    "timeYear": 281,
+    "time": 286,
+    "timeDay": 402,
+    "timeWeek": 271,
+    "timeMonth": 286,
+    "timeYear": 286,
     "dailyMinutesDown": {}
   },
   {
@@ -146,11 +154,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 120,
-    "timeDay": 105,
-    "timeWeek": 103,
-    "timeMonth": 120,
-    "timeYear": 120,
+    "time": 122,
+    "timeDay": 173,
+    "timeWeek": 114,
+    "timeMonth": 122,
+    "timeYear": 122,
     "dailyMinutesDown": {}
   },
   {
@@ -164,11 +172,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.63%",
     "uptimeYear": "99.92%",
-    "time": 219,
-    "timeDay": 191,
-    "timeWeek": 164,
-    "timeMonth": 219,
-    "timeYear": 219,
+    "time": 224,
+    "timeDay": 390,
+    "timeWeek": 200,
+    "timeMonth": 224,
+    "timeYear": 224,
     "dailyMinutesDown": {
       "2026-12-05": 163
     }
